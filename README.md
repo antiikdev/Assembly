@@ -32,7 +32,6 @@ The experiments use Microsoft's Macro Assembler (MASM) and the Windows x64 calli
 - The call to `fgetc` does not allocate the required stack shadow space.
 - End-of-file and error handling are incomplete.
 - No automated tests are included.
-- Historical Visual Studio cache and build artefacts remain in the repository.
 
 ## References
 
@@ -48,3 +47,6 @@ The experiments use Microsoft's Macro Assembler (MASM) and the Windows x64 calli
 This is a historical hobby project, preserved as an example of my earlier programming experiments and personal interests.
 
 It is not actively maintained. The examples contain known technical errors and should not be treated as reference implementations.
+
+Generated build artefacts and local development environment files were removed in December 2026 before archiving.
+The original source code and its known limitations have been preserved.
